@@ -1,0 +1,1261 @@
+10:04:00 [clickhouse_sink] INFO: started (topic=cern.reco.particles, group=cern-clickhouse-sink)
+10:04:01 [clickhouse_sink] INFO: written so far: 0
+10:04:31 [clickhouse_sink] INFO: written so far: 0
+10:05:01 [clickhouse_sink] INFO: written so far: 0
+10:05:31 [clickhouse_sink] INFO: written so far: 0
+10:06:01 [clickhouse_sink] INFO: written so far: 0
+10:06:31 [clickhouse_sink] INFO: written so far: 0
+10:07:02 [clickhouse_sink] INFO: written so far: 0
+10:07:32 [clickhouse_sink] INFO: written so far: 0
+10:08:02 [clickhouse_sink] INFO: written so far: 0
+10:08:32 [clickhouse_sink] INFO: written so far: 0
+10:09:02 [clickhouse_sink] INFO: written so far: 0
+10:09:32 [clickhouse_sink] INFO: written so far: 0
+10:10:03 [clickhouse_sink] INFO: written so far: 0
+10:10:33 [clickhouse_sink] INFO: written so far: 0
+10:11:03 [clickhouse_sink] INFO: written so far: 0
+10:11:33 [clickhouse_sink] INFO: written so far: 0
+10:12:03 [clickhouse_sink] INFO: written so far: 0
+10:12:33 [clickhouse_sink] INFO: written so far: 0
+10:13:03 [clickhouse_sink] INFO: written so far: 0
+10:13:34 [clickhouse_sink] INFO: written so far: 0
+10:14:04 [clickhouse_sink] INFO: written so far: 0
+10:14:34 [clickhouse_sink] INFO: written so far: 0
+10:15:04 [clickhouse_sink] INFO: written so far: 0
+10:15:34 [clickhouse_sink] INFO: written so far: 0
+10:16:04 [clickhouse_sink] INFO: written so far: 0
+10:16:34 [clickhouse_sink] INFO: written so far: 0
+10:17:05 [clickhouse_sink] INFO: written so far: 0
+10:17:35 [clickhouse_sink] INFO: written so far: 0
+10:18:05 [clickhouse_sink] INFO: written so far: 0
+10:18:35 [clickhouse_sink] INFO: written so far: 0
+10:19:05 [clickhouse_sink] INFO: written so far: 0
+10:19:35 [clickhouse_sink] INFO: written so far: 0
+10:20:05 [clickhouse_sink] INFO: written so far: 0
+10:20:36 [clickhouse_sink] INFO: written so far: 0
+10:21:06 [clickhouse_sink] INFO: written so far: 0
+10:21:36 [clickhouse_sink] INFO: written so far: 0
+10:22:06 [clickhouse_sink] INFO: written so far: 0
+10:22:36 [clickhouse_sink] INFO: written so far: 0
+10:23:06 [clickhouse_sink] INFO: written so far: 0
+10:23:36 [clickhouse_sink] INFO: written so far: 0
+10:24:06 [clickhouse_sink] INFO: written so far: 0
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+10:24:37 [clickhouse_sink] INFO: written so far: 0
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+10:25:07 [clickhouse_sink] INFO: written so far: 0
+10:25:37 [clickhouse_sink] INFO: written so far: 0
+10:26:07 [clickhouse_sink] INFO: written so far: 0
+10:26:37 [clickhouse_sink] INFO: written so far: 0
+10:27:07 [clickhouse_sink] INFO: written so far: 0
+10:27:37 [clickhouse_sink] INFO: written so far: 0
+10:28:07 [clickhouse_sink] INFO: written so far: 0
+10:28:38 [clickhouse_sink] INFO: written so far: 0
+10:29:08 [clickhouse_sink] INFO: written so far: 0
+10:29:38 [clickhouse_sink] INFO: written so far: 0
+10:30:08 [clickhouse_sink] INFO: written so far: 0
+10:30:38 [clickhouse_sink] INFO: written so far: 0
+10:31:08 [clickhouse_sink] INFO: written so far: 0
+10:31:38 [clickhouse_sink] INFO: written so far: 0
+10:32:08 [clickhouse_sink] INFO: written so far: 0
+10:32:38 [clickhouse_sink] INFO: written so far: 0
+10:33:09 [clickhouse_sink] INFO: written so far: 0
+10:33:39 [clickhouse_sink] INFO: written so far: 0
+10:34:09 [clickhouse_sink] INFO: written so far: 0
+10:34:39 [clickhouse_sink] INFO: written so far: 0
+10:35:09 [clickhouse_sink] INFO: written so far: 0
+10:35:39 [clickhouse_sink] INFO: written so far: 0
+10:36:09 [clickhouse_sink] INFO: written so far: 0
+%5|1796036279.904|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9094/1]: localhost:9094/1: Timed out FetchRequest in flight (after 1296994ms, timeout #0)
+%4|1796036279.908|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9094/1]: localhost:9094/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1796036279.909|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 1299477 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+10:58:00 [clickhouse_sink] INFO: written so far: 0
+10:58:29 [clickhouse_sink] INFO: written so far: 0
+10:59:00 [clickhouse_sink] INFO: written so far: 0
+10:59:30 [clickhouse_sink] INFO: written so far: 236
+11:00:00 [clickhouse_sink] INFO: written so far: 704
+11:00:30 [clickhouse_sink] INFO: written so far: 930
+11:01:00 [clickhouse_sink] INFO: written so far: 930
+11:01:30 [clickhouse_sink] INFO: written so far: 930
+11:02:01 [clickhouse_sink] INFO: written so far: 930
+11:02:31 [clickhouse_sink] INFO: written so far: 930
+11:03:01 [clickhouse_sink] INFO: written so far: 930
+11:03:31 [clickhouse_sink] INFO: written so far: 930
+11:04:01 [clickhouse_sink] INFO: written so far: 930
+11:04:32 [clickhouse_sink] INFO: written so far: 930
+11:05:02 [clickhouse_sink] INFO: written so far: 930
+11:05:32 [clickhouse_sink] INFO: written so far: 930
+11:06:02 [clickhouse_sink] INFO: written so far: 930
+11:06:32 [clickhouse_sink] INFO: written so far: 930
+11:07:02 [clickhouse_sink] INFO: written so far: 930
+11:07:32 [clickhouse_sink] INFO: written so far: 930
+11:08:02 [clickhouse_sink] INFO: written so far: 930
+11:08:33 [clickhouse_sink] INFO: written so far: 930
+11:09:03 [clickhouse_sink] INFO: written so far: 930
+11:09:33 [clickhouse_sink] INFO: written so far: 930
+11:10:03 [clickhouse_sink] INFO: written so far: 930
+11:10:33 [clickhouse_sink] INFO: written so far: 930
+11:11:03 [clickhouse_sink] INFO: written so far: 930
+11:11:34 [clickhouse_sink] INFO: written so far: 930
+11:12:04 [clickhouse_sink] INFO: written so far: 930
+11:12:34 [clickhouse_sink] INFO: written so far: 930
+11:13:04 [clickhouse_sink] INFO: written so far: 930
+11:13:34 [clickhouse_sink] INFO: written so far: 930
+11:14:04 [clickhouse_sink] INFO: written so far: 930
+11:14:34 [clickhouse_sink] INFO: written so far: 930
+11:15:04 [clickhouse_sink] INFO: written so far: 930
+11:15:35 [clickhouse_sink] INFO: written so far: 930
+11:16:05 [clickhouse_sink] INFO: written so far: 930
+11:16:35 [clickhouse_sink] INFO: written so far: 930
+11:17:05 [clickhouse_sink] INFO: written so far: 930
+11:17:35 [clickhouse_sink] INFO: written so far: 930
+11:18:05 [clickhouse_sink] INFO: written so far: 930
+11:18:35 [clickhouse_sink] INFO: written so far: 930
+11:19:06 [clickhouse_sink] INFO: written so far: 930
+11:19:36 [clickhouse_sink] INFO: written so far: 930
+11:20:06 [clickhouse_sink] INFO: written so far: 930
+11:20:36 [clickhouse_sink] INFO: written so far: 930
+11:21:06 [clickhouse_sink] INFO: written so far: 930
+11:21:36 [clickhouse_sink] INFO: written so far: 930
+11:22:06 [clickhouse_sink] INFO: written so far: 930
+11:22:36 [clickhouse_sink] INFO: written so far: 930
+11:23:06 [clickhouse_sink] INFO: written so far: 930
+11:23:37 [clickhouse_sink] INFO: written so far: 930
+11:24:07 [clickhouse_sink] INFO: written so far: 930
+11:24:37 [clickhouse_sink] INFO: written so far: 930
+11:25:07 [clickhouse_sink] INFO: written so far: 930
+11:25:37 [clickhouse_sink] INFO: written so far: 930
+11:26:07 [clickhouse_sink] INFO: written so far: 930
+11:26:37 [clickhouse_sink] INFO: written so far: 930
+11:27:07 [clickhouse_sink] INFO: written so far: 930
+11:27:37 [clickhouse_sink] INFO: written so far: 930
+11:28:08 [clickhouse_sink] INFO: written so far: 930
+11:28:38 [clickhouse_sink] INFO: written so far: 930
+11:29:08 [clickhouse_sink] INFO: written so far: 930
+11:29:38 [clickhouse_sink] INFO: written so far: 930
+11:30:08 [clickhouse_sink] INFO: written so far: 930
+11:30:38 [clickhouse_sink] INFO: written so far: 930
+11:31:08 [clickhouse_sink] INFO: written so far: 930
+11:31:38 [clickhouse_sink] INFO: written so far: 930
+11:32:08 [clickhouse_sink] INFO: written so far: 930
+11:32:38 [clickhouse_sink] INFO: written so far: 930
+11:33:09 [clickhouse_sink] INFO: written so far: 930
+11:33:39 [clickhouse_sink] INFO: written so far: 930
+11:34:09 [clickhouse_sink] INFO: written so far: 930
+11:34:39 [clickhouse_sink] INFO: written so far: 930
+11:35:09 [clickhouse_sink] INFO: written so far: 930
+11:35:39 [clickhouse_sink] INFO: written so far: 930
+11:36:09 [clickhouse_sink] INFO: written so far: 930
+11:36:39 [clickhouse_sink] INFO: written so far: 930
+11:37:09 [clickhouse_sink] INFO: written so far: 930
+11:37:39 [clickhouse_sink] INFO: written so far: 930
+11:38:10 [clickhouse_sink] INFO: written so far: 930
+11:38:40 [clickhouse_sink] INFO: written so far: 930
+11:39:10 [clickhouse_sink] INFO: written so far: 930
+11:39:40 [clickhouse_sink] INFO: written so far: 930
+11:40:10 [clickhouse_sink] INFO: written so far: 930
+11:40:40 [clickhouse_sink] INFO: written so far: 930
+(status write failed: ('Unable to complete the operation against any hosts', {<Host: 127.0.0.1:9042 datacenter1>: ConnectionShutdown('Connection to 127.0.0.1:9042 was closed')}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796038867.603|FAIL|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator: localhost:9094: Disconnected: connection closed by peer: POLLHUP (after 5825975ms in state UP)
+%4|1796038867.611|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/1]: localhost:9094/1: Disconnected: connection closed by peer: POLLHUP (after 2587899ms in state UP)
+%6|1796038867.687|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796038867.740|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796038867.804|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796038867.871|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796038867.935|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796038867.988|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796038868.049|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796038868.113|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796038868.174|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796038868.236|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796038868.309|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796038868.369|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796038868.429|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796038868.483|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796038868.545|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796038868.609|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796038868.675|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:41:10 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796038873.047|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4318ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038875.112|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038877.187|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038879.268|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2019ms in state CONNECT)
+%4|1796038880.929|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 15044 ms without a successful response from the group coordinator (broker -1, last error was Success): revoking assignment and rejoining group
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038881.336|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2022ms in state CONNECT)
+%3|1796038883.430|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2062ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038885.546|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2054ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038887.647|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038889.679|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2016ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038891.799|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2056ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038893.911|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2051ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038896.016|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038898.062|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038900.144|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2051ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:41:41 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038902.260|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2053ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038904.376|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038906.489|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2051ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038908.590|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038910.667|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038912.729|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038914.788|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038916.846|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2043ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038918.961|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038921.082|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2058ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038923.164|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2021ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038925.252|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2041ms in state CONNECT)
+%3|1796038927.316|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038929.377|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:42:11 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038931.418|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038933.495|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038935.561|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038937.681|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2057ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038939.792|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038941.849|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2043ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038943.942|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038946.012|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038948.057|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2030ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038950.125|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2037ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038952.169|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2014ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038954.252|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2023ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038956.359|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2059ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038958.465|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038960.507|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2027ms in state CONNECT)
+11:42:41 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038962.610|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2056ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038964.711|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038966.773|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038968.821|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2034ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038970.882|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038972.964|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2053ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038975.067|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038977.102|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038979.186|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2053ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038981.287|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038983.359|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2059ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038985.474|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2054ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038987.602|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2063ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038989.679|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2019ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:43:11 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038991.768|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038993.826|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038995.895|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796038998.008|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039000.125|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2056ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039002.211|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2024ms in state CONNECT)
+%3|1796039004.258|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2017ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039006.363|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2058ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039008.469|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039010.529|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039012.590|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2048ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039014.640|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2034ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039016.717|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039018.781|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2048ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039020.888|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2046ms in state CONNECT)
+11:43:41 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039022.943|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039024.999|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039027.059|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039029.133|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2059ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039031.192|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039033.264|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2058ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039035.383|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2057ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039037.501|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2057ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039039.600|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2037ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039041.672|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2040ms in state CONNECT)
+%3|1796039043.738|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039045.799|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039047.873|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2059ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039049.988|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2054ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:44:11 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039052.094|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039054.154|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039056.227|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2058ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039058.336|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039060.385|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039062.478|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2062ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039064.596|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2057ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039066.701|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039068.747|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039070.812|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039072.896|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039075.000|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039077.071|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039079.193|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2060ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039081.288|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+11:44:41 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039083.371|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2052ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039085.475|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039087.542|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039089.596|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2022ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039091.671|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039093.731|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039095.800|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2037ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039097.874|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039099.935|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039101.995|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039104.041|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039106.108|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039108.173|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2034ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039110.243|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2043ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:45:11 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039112.300|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039114.363|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2048ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039116.477|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2051ms in state CONNECT)
+%3|1796039118.543|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2035ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039120.604|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039122.659|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2024ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039124.752|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039126.817|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2051ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039128.926|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039130.984|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039133.032|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039135.125|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039137.227|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039139.329|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039141.399|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2054ms in state CONNECT)
+11:45:42 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039143.477|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2016ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039145.555|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039147.636|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2051ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039149.681|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039151.757|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039153.803|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2030ms in state CONNECT)
+%3|1796039155.856|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2026ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039157.923|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039160.013|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039162.071|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2043ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039164.128|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039166.228|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039168.299|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2054ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039170.407|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:46:12 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039172.511|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039174.562|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039176.626|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039178.711|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039180.762|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2035ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039182.842|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039184.898|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039186.950|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2036ms in state CONNECT)
+%3|1796039188.997|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2016ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039191.102|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2060ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039193.206|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039195.260|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2022ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039197.339|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039199.425|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039201.497|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2010ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:46:42 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039203.597|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039205.666|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039207.719|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2022ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039209.807|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2041ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039211.875|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2052ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039213.985|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039216.056|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2057ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039218.143|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2026ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039220.213|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2023ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039222.297|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2022ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039224.366|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2022ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039226.458|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+%3|1796039228.500|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039230.564|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2048ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:47:12 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039232.622|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039234.692|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039236.798|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039238.860|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039240.945|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2055ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039243.027|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2020ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039245.117|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039247.166|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039249.230|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039251.304|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039253.358|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039255.423|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2035ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039257.487|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039259.599|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2064ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039261.654|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2053ms in state CONNECT)
+11:47:42 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039263.752|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2037ms in state CONNECT)
+%3|1796039265.803|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2021ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039267.886|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2035ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039269.931|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2015ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039272.029|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2052ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039274.152|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2058ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039276.248|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2035ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039278.325|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039280.386|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039282.460|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2043ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039284.508|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039286.565|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2027ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039288.635|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2037ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039290.717|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2051ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:48:12 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039292.831|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2052ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039294.934|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039296.995|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039299.050|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039301.096|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2030ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039303.166|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2038ms in state CONNECT)
+%3|1796039305.220|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039307.275|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039309.322|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039311.398|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039313.447|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2035ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039315.519|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2056ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039317.619|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039319.705|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2056ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039321.755|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2034ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:48:42 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039323.811|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2023ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039325.899|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039327.939|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2025ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039330.014|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2045ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039332.063|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039334.130|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039336.180|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2034ms in state CONNECT)
+%3|1796039338.237|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2025ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039340.317|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039342.383|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2035ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039344.447|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039346.510|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039348.573|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2034ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039350.652|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2048ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039352.735|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2021ms in state CONNECT)
+11:49:13 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039354.802|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2019ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039356.880|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039358.946|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2034ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039361.006|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039363.050|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039365.123|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2059ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039367.213|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039369.302|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2057ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039371.398|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2033ms in state CONNECT)
+%3|1796039373.451|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2022ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039375.533|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039377.598|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2034ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039379.702|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2059ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039381.809|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2043ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:49:43 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039383.874|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039385.994|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2048ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039388.047|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2039ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039390.136|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2058ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039392.226|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2028ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039394.275|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2019ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039396.351|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2029ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039398.426|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2047ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039400.485|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039402.539|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2038ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039404.622|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2052ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039406.738|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2056ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039408.832|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2031ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039410.904|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2043ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039412.965|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2044ms in state CONNECT)
+11:50:13 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039415.036|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2059ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039417.142|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2044ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039419.190|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2032ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796039421.264|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796039421.806|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 13ms in state APIVERSION_QUERY)
+%6|1796039421.865|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 19ms in state APIVERSION_QUERY)
+%6|1796039421.910|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039421.968|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039422.035|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796039422.090|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039422.151|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039422.215|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039422.275|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039422.346|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796039422.397|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039422.464|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039422.528|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796039422.585|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039422.663|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 18ms in state APIVERSION_QUERY)
+%6|1796039422.725|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 18ms in state APIVERSION_QUERY)
+%6|1796039422.780|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 13ms in state APIVERSION_QUERY)
+%6|1796039422.838|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039422.912|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 17ms in state APIVERSION_QUERY)
+%6|1796039422.962|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039423.020|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039423.087|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796039423.147|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796039423.206|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039423.273|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 9ms in state APIVERSION_QUERY)
+%6|1796039423.330|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039423.397|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 9ms in state APIVERSION_QUERY)
+%6|1796039423.455|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796039423.519|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796039423.586|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 10ms in state APIVERSION_QUERY)
+%6|1796039423.640|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796039423.699|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039423.763|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039423.827|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796039423.882|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796039423.948|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796039424.009|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796039424.077|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 13ms in state APIVERSION_QUERY)
+%6|1796039424.128|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039424.189|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039424.251|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039424.311|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039424.375|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039424.434|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039424.497|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039424.556|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796039424.618|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796039424.683|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039424.741|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039424.803|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039424.865|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039424.930|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039424.989|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796039425.054|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039425.116|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039425.175|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039425.237|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039425.300|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039425.359|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039425.433|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796039425.484|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039425.549|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039425.612|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796039425.670|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039425.732|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039425.791|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039425.854|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039425.916|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039425.977|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039426.038|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039426.098|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796039426.162|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039426.223|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039426.286|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796039426.344|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039426.406|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039426.478|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796039426.530|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039426.592|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039426.654|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039426.714|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039426.778|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796039426.838|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039426.898|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039426.961|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039427.023|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039427.082|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.155|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796039427.207|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.271|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796039427.330|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.392|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.462|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 11ms in state APIVERSION_QUERY)
+%6|1796039427.521|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796039427.578|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.641|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039427.700|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.762|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.823|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039427.887|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039427.954|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 10ms in state APIVERSION_QUERY)
+%6|1796039428.017|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 9ms in state APIVERSION_QUERY)
+%6|1796039428.077|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796039428.134|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039428.194|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039428.256|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039428.318|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796039428.390|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 10ms in state APIVERSION_QUERY)
+%6|1796039428.439|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039428.512|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 10ms in state APIVERSION_QUERY)
+%6|1796039428.590|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 23ms in state APIVERSION_QUERY)
+%6|1796039428.622|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039428.685|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039428.758|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 11ms in state APIVERSION_QUERY)
+%6|1796039428.809|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039428.870|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039428.939|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 11ms in state APIVERSION_QUERY)
+%6|1796039428.997|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796039429.056|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039429.117|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039429.177|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796039429.239|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039429.300|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039429.371|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 11ms in state APIVERSION_QUERY)
+%6|1796039429.423|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039429.486|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039429.555|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796039429.621|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796039429.673|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039429.736|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039429.798|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796039429.863|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796039429.921|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796039429.980|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039430.049|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 9ms in state APIVERSION_QUERY)
+%6|1796039430.109|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796039430.167|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039430.235|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796039430.291|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039430.351|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796039430.415|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039430.473|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796039430.541|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796039430.604|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:50:43 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:51:13 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:51:43 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:52:13 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:52:43 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:53:13 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:53:44 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:54:14 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:54:44 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:55:14 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:55:44 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:56:14 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:56:44 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:57:14 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:57:44 [clickhouse_sink] INFO: written so far: 930
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+11:58:01 [clickhouse_sink] INFO: stopped, total written 930
+11:58:50 [clickhouse_sink] INFO: started (group=cern-clickhouse-internal, topics=7)
+11:58:50 [clickhouse_sink] INFO: written so far: 0
+11:59:20 [clickhouse_sink] INFO: written so far: 0
+11:59:50 [clickhouse_sink] INFO: written so far: 0
+12:00:20 [clickhouse_sink] INFO: written so far: 0
+12:00:51 [clickhouse_sink] INFO: written so far: 0
+12:01:21 [clickhouse_sink] INFO: written so far: 0
+12:01:51 [clickhouse_sink] INFO: written so far: 0
+(status write failed: ('Unable to complete the operation against any hosts', {<Host: 127.0.0.1:9042 datacenter1>: <Error from server: code=0000 [Server error] message="java.lang.IllegalArgumentException: Unknown CF 0bf5ef00-eca2-11f1-b838-b73fa72800af">}))
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+12:02:21 [clickhouse_sink] INFO: written so far: 0
+(log write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="table pipeline_status does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="table pipeline_status does not exist")
+12:02:51 [clickhouse_sink] INFO: written so far: 0
+12:03:21 [clickhouse_sink] INFO: written so far: 129
+12:03:52 [clickhouse_sink] INFO: written so far: 3251
+12:04:22 [clickhouse_sink] INFO: written so far: 6175
+12:04:52 [clickhouse_sink] INFO: written so far: 9242
+12:05:22 [clickhouse_sink] INFO: written so far: 10598
+12:05:52 [clickhouse_sink] INFO: written so far: 10598
+12:06:22 [clickhouse_sink] INFO: written so far: 10598
+12:06:52 [clickhouse_sink] INFO: written so far: 10598
+12:07:23 [clickhouse_sink] INFO: written so far: 10598
+%6|1796040462.056|FAIL|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator: localhost:9094: Disconnected: connection closed by peer: POLLHUP (after 531784ms in state UP)
+%4|1796040462.064|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/1]: localhost:9094/1: Disconnected: connection closed by peer: POLLHUP (after 531806ms in state UP)
+%6|1796040462.132|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796040462.193|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796040462.262|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796040462.321|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796040462.385|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796040462.444|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040462.516|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 9ms in state APIVERSION_QUERY)
+%6|1796040462.572|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796040462.632|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.700|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796040462.766|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796040462.829|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796040462.891|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796040462.952|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796040463.001|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796040463.070|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796040463.137|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796040463.187|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796040463.261|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {<Host: 127.0.0.1:9042 datacenter1>: ConnectionShutdown('Connection to 127.0.0.1:9042 was closed')}))
+%6|1796040463.567|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 255ms in state APIVERSION_QUERY)
+%6|1796040463.620|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040465.712|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2037ms in state CONNECT)
+%3|1796040467.813|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040469.924|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2050ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040472.028|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2042ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+12:07:53 [clickhouse_sink] INFO: written so far: 10598
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040474.143|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2053ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%4|1796040475.200|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 15022 ms without a successful response from the group coordinator (broker -1, last error was Success): revoking assignment and rejoining group
+%3|1796040476.241|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040478.283|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2027ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040480.361|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2046ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040482.476|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2052ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040484.577|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+13:35:43 [clickhouse_sink] INFO: started (group=cern-clickhouse-internal, topics=7)
+13:35:43 [clickhouse_sink] INFO: written so far: 0
+13:36:14 [clickhouse_sink] INFO: written so far: 1625
+13:36:44 [clickhouse_sink] INFO: written so far: 2431
+13:37:14 [clickhouse_sink] INFO: written so far: 2431
+13:37:44 [clickhouse_sink] INFO: written so far: 2431
+13:38:14 [clickhouse_sink] INFO: written so far: 2431
+13:38:44 [clickhouse_sink] INFO: written so far: 2431
+13:39:15 [clickhouse_sink] INFO: written so far: 2431
+13:39:45 [clickhouse_sink] INFO: written so far: 2431
+13:40:15 [clickhouse_sink] INFO: written so far: 2431
+13:40:45 [clickhouse_sink] INFO: written so far: 2431
+13:41:15 [clickhouse_sink] INFO: written so far: 2431
+13:41:45 [clickhouse_sink] INFO: written so far: 2431
+13:42:15 [clickhouse_sink] INFO: written so far: 2431
+13:42:45 [clickhouse_sink] INFO: written so far: 2431
+13:43:15 [clickhouse_sink] INFO: written so far: 2431
+13:43:46 [clickhouse_sink] INFO: written so far: 2431
+13:44:16 [clickhouse_sink] INFO: written so far: 2431
+13:44:46 [clickhouse_sink] INFO: written so far: 2431
+13:45:16 [clickhouse_sink] INFO: written so far: 2431
+13:45:46 [clickhouse_sink] INFO: written so far: 2431
+13:46:16 [clickhouse_sink] INFO: written so far: 2431
+13:46:47 [clickhouse_sink] INFO: written so far: 2431
+13:47:17 [clickhouse_sink] INFO: written so far: 2431
+13:47:47 [clickhouse_sink] INFO: written so far: 2431
+13:48:17 [clickhouse_sink] INFO: written so far: 2431
+13:48:47 [clickhouse_sink] INFO: written so far: 2431
+13:49:17 [clickhouse_sink] INFO: written so far: 2431
+13:49:47 [clickhouse_sink] INFO: written so far: 2431
+13:50:17 [clickhouse_sink] INFO: written so far: 2431
+13:50:48 [clickhouse_sink] INFO: written so far: 2431
+13:51:18 [clickhouse_sink] INFO: written so far: 2431
+13:51:48 [clickhouse_sink] INFO: written so far: 2431
+13:52:18 [clickhouse_sink] INFO: written so far: 2431
+13:52:48 [clickhouse_sink] INFO: written so far: 2431
+13:53:18 [clickhouse_sink] INFO: written so far: 2431
+13:53:48 [clickhouse_sink] INFO: written so far: 2431
+13:54:18 [clickhouse_sink] INFO: written so far: 2431
+13:54:48 [clickhouse_sink] INFO: written so far: 2431
+13:55:18 [clickhouse_sink] INFO: written so far: 2431
+13:55:49 [clickhouse_sink] INFO: written so far: 2431
+13:56:19 [clickhouse_sink] INFO: written so far: 2431
+13:56:49 [clickhouse_sink] INFO: written so far: 2431
+13:57:19 [clickhouse_sink] INFO: written so far: 2431
+13:57:49 [clickhouse_sink] INFO: written so far: 2431
+13:58:19 [clickhouse_sink] INFO: written so far: 2431
+13:58:49 [clickhouse_sink] INFO: written so far: 2431
+13:59:19 [clickhouse_sink] INFO: written so far: 2431
+13:59:50 [clickhouse_sink] INFO: written so far: 2431
+14:00:20 [clickhouse_sink] INFO: written so far: 2431
+14:00:50 [clickhouse_sink] INFO: written so far: 2431
+14:01:20 [clickhouse_sink] INFO: written so far: 5127
+14:01:34 [clickhouse_sink] INFO: stopped, total written 6504

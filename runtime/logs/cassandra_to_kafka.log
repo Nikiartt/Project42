@@ -1,0 +1,163 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\cassandra_to_kafka.py", line 159, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\cassandra_to_kafka.py", line 35, in main
+    "q_first": s.prepare("SELECT queued_at, kind, run_id, lb_id, event_ids FROM export_queue WHERE station_id = ? LIMIT 200"),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\cassandra_to_kafka.py", line 159, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\cassandra_to_kafka.py", line 35, in main
+    "q_first": s.prepare("SELECT queued_at, kind, run_id, lb_id, event_ids FROM export_queue WHERE station_id = ? LIMIT 200"),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\cassandra_to_kafka.py", line 159, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\cassandra_to_kafka.py", line 35, in main
+    "q_first": s.prepare("SELECT queued_at, kind, run_id, lb_id, event_ids FROM export_queue WHERE station_id = ? LIMIT 200"),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+12:03:01 [cassandra_to_kafka] INFO: started: stations=[1, 2, 3], checkpoints={1: None, 2: None, 3: None}
+12:03:01 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 0, 'luminosity_blocks': 0, 'events': 0, 'trigger_records': 0}
+12:03:32 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 12, 'luminosity_blocks': 39, 'events': 117, 'trigger_records': 936}
+12:04:02 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 42, 'luminosity_blocks': 129, 'events': 387, 'trigger_records': 3096}
+12:04:32 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 72, 'luminosity_blocks': 219, 'events': 657, 'trigger_records': 5256}
+12:05:02 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 102, 'luminosity_blocks': 309, 'events': 927, 'trigger_records': 7416}
+12:05:33 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 105, 'luminosity_blocks': 315, 'events': 945, 'trigger_records': 7560}
+12:06:03 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 105, 'luminosity_blocks': 315, 'events': 945, 'trigger_records': 7560}
+12:06:33 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 105, 'luminosity_blocks': 315, 'events': 945, 'trigger_records': 7560}
+12:07:03 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 105, 'luminosity_blocks': 315, 'events': 945, 'trigger_records': 7560}
+12:07:34 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 105, 'luminosity_blocks': 315, 'events': 945, 'trigger_records': 7560}
+%6|1796040462.260|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+12:07:42 [cassandra_to_kafka] ERROR: station 1: ('Unable to complete the operation against any hosts', {<Host: 127.0.0.1:9042 datacenter1>: ConnectionShutdown('Connection to 127.0.0.1:9042 was closed')}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796040462.321|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796040462.381|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.443|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.507|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040462.571|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796040462.636|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796040462.696|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040462.762|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796040462.831|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 9ms in state APIVERSION_QUERY)
+%6|1796040462.907|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796040462.952|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796040463.002|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040463.070|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796040463.130|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796040463.187|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796040463.261|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 0ms in state APIVERSION_QUERY)
+%6|1796040463.567|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 244ms in state APIVERSION_QUERY)
+12:07:44 [cassandra_to_kafka] ERROR: station 2: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+12:07:46 [cassandra_to_kafka] ERROR: station 3: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040466.313|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2037ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040468.386|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2042ms in state CONNECT)
+12:07:48 [cassandra_to_kafka] ERROR: station 1: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+12:07:50 [cassandra_to_kafka] ERROR: station 2: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040471.347|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2045ms in state CONNECT)
+12:07:52 [cassandra_to_kafka] ERROR: station 3: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040473.427|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2049ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+12:07:55 [cassandra_to_kafka] ERROR: station 1: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040476.380|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2037ms in state CONNECT)
+12:07:57 [cassandra_to_kafka] ERROR: station 2: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040478.471|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2045ms in state CONNECT)
+12:07:59 [cassandra_to_kafka] ERROR: station 3: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040481.433|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2051ms in state CONNECT)
+12:08:01 [cassandra_to_kafka] ERROR: station 1: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040483.506|FAIL|rdkafka#producer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2042ms in state CONNECT)
+12:08:03 [cassandra_to_kafka] ERROR: station 2: ('Unable to complete the operation against any hosts', {}) (will retry)
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+%4|1796218543.777|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker localhost:9094/1: Broker: Coordinator load in progress: retrying
+%4|1796218543.783|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker localhost:9094/1: Broker: Coordinator load in progress: retrying
+13:35:44 [cassandra_to_kafka] INFO: started: stations=[1, 2, 3], checkpoints={1: '471fdeba', 2: '471fdec4', 3: '471fdeb0'}
+13:35:44 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 0, 'luminosity_blocks': 0, 'events': 0, 'trigger_records': 0}
+13:36:14 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 15, 'luminosity_blocks': 51, 'events': 153, 'trigger_records': 1224}
+13:36:45 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:37:15 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:37:45 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:38:15 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:38:46 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:39:16 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:39:46 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:40:16 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:40:46 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:41:17 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:41:47 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:42:17 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:42:47 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:43:18 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:43:48 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:44:18 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:44:49 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:45:19 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:45:49 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:46:19 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:46:50 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:47:20 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:47:50 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:48:20 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:48:51 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:49:21 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:49:51 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:50:21 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:50:52 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:51:22 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:51:52 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:52:22 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:52:53 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:53:23 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:53:53 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:54:23 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:54:53 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:55:24 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:55:54 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:56:24 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:56:54 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:57:25 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:57:55 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:58:25 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:58:55 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:59:26 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+13:59:56 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+14:00:26 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 24, 'luminosity_blocks': 72, 'events': 216, 'trigger_records': 1728}
+14:00:56 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 27, 'luminosity_blocks': 84, 'events': 252, 'trigger_records': 2016}
+14:01:27 [cassandra_to_kafka] INFO: published: {'stations': 3, 'trigger_configurations': 24, 'runs': 57, 'luminosity_blocks': 174, 'events': 522, 'trigger_records': 4176}
+14:01:38 [cassandra_to_kafka] INFO: stopped, published: {'stations': 3, 'trigger_configurations': 24, 'runs': 69, 'luminosity_blocks': 207, 'events': 621, 'trigger_records': 4968}

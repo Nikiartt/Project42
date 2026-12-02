@@ -1,0 +1,6 @@
+streamlit>=1.40
+cassandra-driver>=3.29.2
+confluent-kafka>=2.5
+clickhouse-connect>=0.8
+psutil>=5.9
+pandas>=2.0

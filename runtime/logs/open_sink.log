@@ -1,0 +1,144 @@
+11:58:52 [open_sink] INFO: started (group=cern-open-sink, topics=7)
+11:58:52 [open_sink] INFO: written so far: 0
+11:59:23 [open_sink] INFO: written so far: 0
+11:59:53 [open_sink] INFO: written so far: 0
+12:00:23 [open_sink] INFO: written so far: 0
+12:00:53 [open_sink] INFO: written so far: 0
+12:01:23 [open_sink] INFO: written so far: 0
+12:01:53 [open_sink] INFO: written so far: 0
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+12:02:23 [open_sink] INFO: written so far: 0
+(log write failed: Error from server: code=2200 [Invalid query] message="keyspace cern_internal_data does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="table pipeline_status does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="table pipeline_status does not exist")
+(status write failed: Error from server: code=2200 [Invalid query] message="table pipeline_status does not exist")
+12:02:54 [open_sink] INFO: written so far: 0
+12:03:24 [open_sink] INFO: written so far: 0
+12:03:54 [open_sink] INFO: written so far: 0
+12:04:24 [open_sink] INFO: written so far: 0
+12:04:54 [open_sink] INFO: written so far: 0
+12:05:25 [open_sink] INFO: written so far: 0
+12:05:55 [open_sink] INFO: written so far: 3051
+12:06:25 [open_sink] INFO: written so far: 3051
+12:06:55 [open_sink] INFO: written so far: 3051
+12:07:25 [open_sink] INFO: written so far: 3051
+%6|1796040462.056|FAIL|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator: localhost:9094: Disconnected: connection closed by peer: POLLHUP (after 529088ms in state UP)
+%6|1796040462.056|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/1]: localhost:9094/1: Disconnected: connection closed by peer: POLLHUP (after 529113ms in state UP)
+%6|1796040462.118|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.180|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.241|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.304|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 4ms in state APIVERSION_QUERY)
+%6|1796040462.364|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.426|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040462.490|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {<Host: 127.0.0.1:9042 datacenter1>: ConnectionShutdown('Connection to 127.0.0.1:9042 was closed')}))
+%6|1796040462.559|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 7ms in state APIVERSION_QUERY)
+%6|1796040462.617|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040462.679|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040462.748|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 8ms in state APIVERSION_QUERY)
+%6|1796040462.814|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 12ms in state APIVERSION_QUERY)
+%6|1796040462.868|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040462.933|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796040462.992|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 6ms in state APIVERSION_QUERY)
+%6|1796040463.050|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040463.111|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040463.175|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5ms in state APIVERSION_QUERY)
+%6|1796040463.234|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 1ms in state APIVERSION_QUERY)
+%6|1796040463.567|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 271ms in state APIVERSION_QUERY)
+%6|1796040463.604|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040463.665|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+%6|1796040463.728|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 3ms in state APIVERSION_QUERY)
+%6|1796040463.788|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 2ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040465.882|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2036ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%6|1796040471.935|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Disconnected: connection closed by peer: POLLHUP (after 5990ms in state APIVERSION_QUERY)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040474.003|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2053ms in state CONNECT)
+%4|1796040475.058|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 15017 ms without a successful response from the group coordinator (broker -1, last error was Success): revoking assignment and rejoining group
+12:07:55 [open_sink] INFO: written so far: 3051
+(log write failed: ('Unable to complete the operation against any hosts', {}))
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040476.117|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2054ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040478.207|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2027ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040480.284|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv4#127.0.0.1:9094 failed: Unknown error (after 2047ms in state CONNECT)
+%3|1796040482.396|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2051ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+%3|1796040484.500|FAIL|rdkafka#consumer-1| [thrd:localhost:9094/bootstrap]: localhost:9094/bootstrap: Connect to ipv6#[::1]:9094 failed: Unknown error (after 2040ms in state CONNECT)
+(status write failed: ('Unable to complete the operation against any hosts', {}))
+13:35:43 [open_sink] INFO: started (group=cern-open-sink, topics=7)
+13:35:43 [open_sink] INFO: written so far: 0
+13:36:14 [open_sink] INFO: written so far: 0
+13:36:44 [open_sink] INFO: written so far: 0
+13:37:14 [open_sink] INFO: written so far: 0
+13:37:44 [open_sink] INFO: written so far: 0
+13:38:14 [open_sink] INFO: written so far: 0
+13:38:45 [open_sink] INFO: written so far: 0
+13:39:15 [open_sink] INFO: written so far: 0
+13:39:45 [open_sink] INFO: written so far: 0
+13:40:15 [open_sink] INFO: written so far: 0
+13:40:45 [open_sink] INFO: written so far: 0
+13:41:16 [open_sink] INFO: written so far: 0
+13:41:46 [open_sink] INFO: written so far: 0
+13:42:16 [open_sink] INFO: written so far: 0
+13:42:46 [open_sink] INFO: written so far: 0
+13:43:16 [open_sink] INFO: written so far: 0
+13:43:46 [open_sink] INFO: written so far: 0
+13:44:16 [open_sink] INFO: written so far: 0
+13:44:47 [open_sink] INFO: written so far: 0
+13:45:17 [open_sink] INFO: written so far: 0
+13:45:47 [open_sink] INFO: written so far: 0
+13:46:17 [open_sink] INFO: written so far: 0
+13:46:47 [open_sink] INFO: written so far: 0
+13:47:17 [open_sink] INFO: written so far: 0
+13:47:48 [open_sink] INFO: written so far: 0
+13:48:18 [open_sink] INFO: written so far: 0
+13:48:48 [open_sink] INFO: written so far: 0
+13:49:18 [open_sink] INFO: written so far: 0
+13:49:48 [open_sink] INFO: written so far: 0
+13:50:18 [open_sink] INFO: written so far: 0
+13:50:48 [open_sink] INFO: written so far: 0
+13:51:19 [open_sink] INFO: written so far: 0
+13:51:49 [open_sink] INFO: written so far: 0
+13:52:19 [open_sink] INFO: written so far: 0
+13:52:49 [open_sink] INFO: written so far: 0
+13:53:19 [open_sink] INFO: written so far: 0
+13:53:49 [open_sink] INFO: written so far: 0
+13:54:19 [open_sink] INFO: written so far: 0
+13:54:49 [open_sink] INFO: written so far: 0
+13:55:19 [open_sink] INFO: written so far: 0
+13:55:49 [open_sink] INFO: written so far: 0
+13:56:19 [open_sink] INFO: written so far: 0
+13:56:49 [open_sink] INFO: written so far: 0
+13:57:20 [open_sink] INFO: written so far: 0
+13:57:50 [open_sink] INFO: written so far: 0
+13:58:20 [open_sink] INFO: written so far: 0
+13:58:50 [open_sink] INFO: written so far: 0
+13:59:20 [open_sink] INFO: written so far: 0
+13:59:50 [open_sink] INFO: written so far: 0
+14:00:20 [open_sink] INFO: written so far: 0
+14:00:51 [open_sink] INFO: written so far: 0
+14:01:21 [open_sink] INFO: written so far: 0
+14:01:51 [open_sink] INFO: written so far: 0
+14:02:21 [open_sink] INFO: written so far: 0
+14:02:51 [open_sink] INFO: written so far: 0
+14:03:21 [open_sink] INFO: written so far: 0
+14:03:51 [open_sink] INFO: written so far: 0
+14:04:21 [open_sink] INFO: written so far: 0
+14:04:52 [open_sink] INFO: written so far: 0
+14:05:22 [open_sink] INFO: written so far: 0
+14:05:52 [open_sink] INFO: written so far: 0
+14:06:03 [open_sink] INFO: stopped, total written 0

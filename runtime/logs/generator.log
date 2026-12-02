@@ -1,0 +1,129 @@
+10:02:35 [generator] INFO: started: stations=[1, 2, 3] rate=3.0 events/s per station
+10:02:36 [generator] INFO: progress: runs=3 lbs=3 events=6
+10:02:51 [generator] INFO: progress: runs=18 lbs=48 events=141
+10:03:06 [generator] INFO: progress: runs=33 lbs=96 events=279
+10:03:21 [generator] INFO: progress: runs=48 lbs=141 events=414
+10:03:36 [generator] INFO: progress: runs=63 lbs=186 events=552
+10:03:51 [generator] INFO: progress: runs=78 lbs=231 events=687
+10:04:06 [generator] INFO: progress: runs=93 lbs=276 events=822
+10:04:21 [generator] INFO: progress: runs=108 lbs=321 events=960
+10:04:37 [generator] INFO: progress: runs=123 lbs=366 events=1095
+10:04:41 [generator] INFO: stopped (all runs completed): runs=126 lbs=378 events=1134
+10:20:02 [generator] INFO: started: stations=[1, 2, 3] rate=3.0 events/s per station
+10:20:02 [generator] INFO: progress: runs=3 lbs=3 events=6
+10:20:08 [generator] INFO: stopped (all runs completed): runs=6 lbs=18 events=54
+10:59:14 [generator] INFO: started: stations=[1, 2, 3] rate=3.0 events/s per station, kafka=on
+10:59:15 [generator] INFO: progress: runs=0 lbs=0 events=0
+10:59:30 [generator] INFO: progress: runs=18 lbs=51 events=144
+10:59:45 [generator] INFO: progress: runs=33 lbs=96 events=282
+11:00:00 [generator] INFO: progress: runs=48 lbs=141 events=417
+11:00:14 [generator] INFO: stopped (all runs completed): runs=60 lbs=180 events=540
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 162, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 127, in main
+    "queue": s.prepare(
+             ^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 162, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 127, in main
+    "queue": s.prepare(
+             ^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 162, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 127, in main
+    "queue": s.prepare(
+             ^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 162, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 127, in main
+    "queue": s.prepare(
+             ^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 162, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 127, in main
+    "queue": s.prepare(
+             ^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 162, in <module>
+    main()
+  File "C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42\cern\generator.py", line 127, in main
+    "queue": s.prepare(
+             ^^^^^^^^^^
+  File "cassandra/cluster.py", line 3188, in cassandra.cluster.Session.prepare
+    raise
+  File "cassandra/cluster.py", line 3185, in cassandra.cluster.Session.prepare
+    response = future.result().one()
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+    raise self._final_exception
+cassandra.InvalidRequest: Error from server: code=2200 [Invalid query] message="table export_queue does not exist"
+12:03:19 [generator] INFO: started: stations=[1, 2, 3] rate=3.0 events/s per station (Cassandra only)
+12:03:19 [generator] INFO: progress: runs=3 lbs=3 events=6
+12:03:34 [generator] INFO: progress: runs=18 lbs=48 events=141
+12:03:50 [generator] INFO: progress: runs=33 lbs=96 events=279
+12:04:05 [generator] INFO: progress: runs=48 lbs=141 events=414
+12:04:20 [generator] INFO: progress: runs=63 lbs=186 events=552
+12:04:35 [generator] INFO: progress: runs=78 lbs=231 events=687
+12:04:50 [generator] INFO: progress: runs=93 lbs=276 events=822
+12:05:04 [generator] INFO: stopped (all runs completed): runs=105 lbs=315 events=945
+13:35:57 [generator] INFO: started: stations=[1, 2, 3] rate=3.0 events/s per station (Cassandra only)
+13:35:57 [generator] INFO: progress: runs=3 lbs=3 events=6
+13:36:12 [generator] INFO: progress: runs=18 lbs=48 events=141
+13:36:21 [generator] INFO: stopped (all runs completed): runs=24 lbs=72 events=216
+14:00:52 [generator] INFO: started: stations=[1, 2, 3] rate=3.0 events/s per station (Cassandra only)
+14:00:52 [generator] INFO: progress: runs=3 lbs=3 events=6
+14:01:08 [generator] INFO: progress: runs=18 lbs=48 events=141
+14:01:23 [generator] INFO: progress: runs=33 lbs=96 events=279
+14:01:38 [generator] INFO: progress: runs=48 lbs=141 events=414
+14:01:43 [generator] INFO: stopped (all runs completed): runs=51 lbs=153 events=459

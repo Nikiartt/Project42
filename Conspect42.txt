@@ -1,0 +1,61 @@
+
+First-time setup (PowerShell)
+cd C:\Users\arturasn\Desktop\LEARN\Univer\NoSqlDb\Project42
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+docker compose up -d --build
+docker compose ps
+.\.venv\Scripts\python.exe -m streamlit run app.py
+
+(Daily start and stop)
+docker desktop start --detach
+docker compose start\
+.\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\python.exe -m streamlit run app.py
+Daily start and stop
+docker compose down -v
+
+---CASANDRA---
+docker exec -it cern-cassandra cqlsh
+
+SELECT * FROM cern_internal_data.stations_by_id LIMIT 15;
+SELECT * FROM cern_internal_data.trigger_configs_by_id LIMIT 15;
+
+SELECT * FROM cern_internal_data.runs_by_id LIMIT 15;
+SELECT * FROM cern_internal_data.luminosity_blocks_by_run LIMIT 15;
+SELECT * FROM cern_internal_data.events_by_id LIMIT 15;
+
+SELECT * FROM cern_internal_data.triggers_by_event LIMIT 15;
+
+SELECT * FROM cern_internal_data.particles_by_event LIMIT 15;
+
+SELECT * FROM cern_internal_data.id_sequences LIMIT 15;
+SELECT * FROM cern_internal_data.pipeline_status LIMIT 15;
+SELECT * FROM cern_internal_data.pipeline_logs LIMIT 15;
+
+
+TRUNCATE cern_internal_data.runs_by_id;
+TRUNCATE cern_internal_data.luminosity_blocks_by_run;
+TRUNCATE cern_internal_data.events_by_id;
+TRUNCATE cern_internal_data.triggers_by_event;
+TRUNCATE cern_internal_data.particles_by_event;
+
+---ClickHouse---
+docker exec -it cern-clickhouse clickhouse-client --user cern --password cern
+
+SELECT * FROM cern_internal.stations LIMIT 15;
+SELECT * FROM cern_internal.runs LIMIT 15;
+SELECT * FROM cern_internal.luminosity_blocks LIMIT 15;
+SELECT * FROM cern_internal.trigger_configurations LIMIT 15;
+SELECT * FROM cern_internal.events LIMIT 15;
+SELECT * FROM cern_internal.trigger_records LIMIT 15;
+SELECT * FROM cern_internal.particles LIMIT 15;
+
+SELECT * FROM cern_open_data.stations LIMIT 15;
+SELECT * FROM cern_open_data.runs LIMIT 15;
+SELECT * FROM cern_open_data.luminosity_blocks LIMIT 15;
+SELECT * FROM cern_open_data.trigger_configurations LIMIT 15;
+SELECT * FROM cern_open_data.events LIMIT 15;
+SELECT * FROM cern_open_data.trigger_records LIMIT 15;
+SELECT * FROM cern_open_data.particles LIMIT 15;

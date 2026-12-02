@@ -1,0 +1,4 @@
+12:05:36 [open_migrator] INFO: job 1: migrating runs 1..30 to open data
+12:05:38 [open_migrator] INFO: job 1 done: {'stations': 3, 'runs': 30, 'luminosity_blocks': 90, 'trigger_configurations': 24, 'events': 270, 'trigger_records': 2160, 'particles': 474} published 3051 rows
+14:07:05 [open_migrator] INFO: job 1: migrating runs 1..30 to open data
+14:07:06 [open_migrator] INFO: job 1 done: {'stations': 3, 'runs': 30, 'luminosity_blocks': 90, 'trigger_configurations': 24, 'events': 270, 'trigger_records': 2160, 'particles': 474} published 3051 rows
